@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
       {
         source: "/api/visas/:path*",
         destination:
-          "https://api-immigration-gamma.vercel.app/api/visas/:path*", // Proxy to Express backend
+          "https://api-immigration.netlify.app/api/visas/:path*", // Proxy to Express backend
       },
     ];
   },
