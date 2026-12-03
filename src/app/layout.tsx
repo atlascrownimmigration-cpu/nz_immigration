@@ -29,6 +29,7 @@ export default function RootLayout({
     <html
       lang="en-NZ"
       className={`${firaSans.variable} font-sans antialiased`}
+      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-white text-[#1E222C]" data-pagetype="HomePage" id="app" suppressHydrationWarning>
         <Providers>
