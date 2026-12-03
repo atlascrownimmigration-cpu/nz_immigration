@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  env: {
+    ...(process.env.NODE_ENV === "production"
+      ? {
+          NEXT_PUBLIC_API_URL:
+            process.env.NEXT_PUBLIC_API_URL ||
+            "https://api-immigration.netlify.app",
+        }
+      : {}),
+  },
   async rewrites() {
     return [
       {

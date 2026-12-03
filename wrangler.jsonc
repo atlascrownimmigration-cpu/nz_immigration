@@ -23,5 +23,9 @@
 	},
 	"observability": {
 		"enabled": true
+	},
+	"vars": {
+		"NEXTAUTH_URL": "https://nz-immigration.atlascrownimmigration.workers.dev",
+		"NEXT_PUBLIC_API_URL": "https://api-immigration.netlify.app"
 	}
 }
